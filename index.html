@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Diwali Wishes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="floating-text">இனிய தீபாவளி வாழ்த்துக்கள்🪔🍫✨🎇</h1>
+    <p>உங்கள் பெயரை உள்ளிட்டு, உங்கள் குடும்பத்திற்கும் வாழ்த்து பெறுங்கள்.</p>
+
+    <input id="username" type="text" placeholder="உங்கள் பெயரை எழுதுங்கள்" />
+    <button type="button" onclick="submitName()">வாழ்த்து</button>
+
+    <h2 id="wishMessage"></h2>
+    <button id="downloadBtn" style="display:none;">📥 அழைப்பிதழ் பதிவிறக்க</button>
+  </div>
+
+  <!-- Visual layers -->
+  <div id="flowers"></div>
+  <canvas id="crackers"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
